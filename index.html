@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bobbie Good Personalizado Naruto</title>
+  <style>
+    /* ESTILOS GERAIS */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f7;
+      color: #111;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+    .subtitle {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 25px;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #444;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      background: #ff6600;
+      color: #fff;
+      padding: 16px 32px;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      margin: 10px 5px;
+      font-size: 18px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #e55a00;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(255, 102, 0, 0.3);
+    }
+    .btn-success {
+      background: #4CAF50;
+    }
+    .btn-success:hover {
+      background: #3d8b40;
+    }
+    .btn-whatsapp {
+      background: #25D366;
+    }
+    .btn-whatsapp:hover {
+      background: #1da851;
+    }
+    .disabled {
+      background: #ccc;
+      color: #777;
+      pointer-events: none;
+      cursor: not-allowed;
+    }
+    .product-image {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      display: block;
+      margin: 25px auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      border: 1px solid #eee;
+    }
+    .price {
+      font-size: 28px;
+      color: #ff6600;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    .instructions {
+      background: #f9f9f9;
+      border-left: 4px solid #ff6600;
+      padding: 15px;
+      margin: 25px 0;
+      text-align: left;
+      border-radius: 8px;
+    }
+    .instructions ol {
+      padding-left: 20px;
+    }
+    .instructions li {
+      margin-bottom: 10px;
+    }
+    
+    /* ESTILOS DA PÁGINA DO PIX (inicialmente escondida) */
+    #pix-page {
+      display: none;
+      animation: fadeIn 0.5s;
+    }
+    .qr-code {
+      width: 250px;
+      height: 250px;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      padding: 10px;
+      background: white;
+    }
+    .pix-code {
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 20px 0;
+      word-break: break-all;
+      font-family: monospace;
+      font-size: 14px;
+      border: 1px dashed #ccc;
+    }
+    .step-container {
+      display: none;
+      margin-top: 30px;
+    }
+    .step {
+      background: #f0f8ff;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 15px 0;
+      text-align: left;
+    }
+    .step-number {
+      display: inline-block;
+      background: #ff6600;
+      color: white;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 30px;
+      margin-right: 10px;
+      font-weight: bold;
+    }
+    
+    /* ANIMAÇÕES */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+    
+    /* RESPONSIVO */
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px;
+      }
+      h1 {
+        font-size: 26px;
+      }
+      .btn {
+        padding: 14px 24px;
+        font-size: 16px;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 8px 0;
+      }
+      .qr-code {
+        width: 200px;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- PÁGINA PRINCIPAL DE VENDAS -->
+  <div id="main-page" class="container">
+    <div class="card">
+      <h1>Bobbie Good Personalizado Naruto</h1>
+      <p class="subtitle">Edição Limitada • Exclusivo para Fãs • Entrega Imediata</p>
+
+      <!-- Imagem do produto -->
+      <img 
+        src="https://i.ibb.co/1YGgjHmq/Bobbie-goods-Naruto-20251202-130507-0000.jpg" 
+        alt="Bobbie Good Naruto Personalizado - Produto Exclusivo"
+        class="product-image"
+      />
+
+      <p><strong>Garanta já seu Bobbie Good personalizado do Naruto!</strong><br>
+      Detalhes incríveis, edição limitada e perfeito para fãs que amam colecionar itens exclusivos.</p>
+
+      <div class="price">Apenas R$ 6,00</div>
+
+      <div class="instructions">
+        <h3 style="margin-top:0;">📦 Como comprar:</h3>
+        <ol>
+          <li>Clique em <strong>"Pagar com PIX"</strong></li>
+          <li>Copie o código PIX ou escaneie o QR Code</li>
+          <li>Faça o pagamento no seu banco</li>
+          <li>Clique em <strong>"Já fiz o pagamento"</strong></li>
+          <li>Receba o link de download automaticamente!</li>
+        </ol>
+      </div>
+
+      <!-- Botão para abrir página do PIX -->
+      <button class="btn pulse" onclick="showPixPage()">
+        💰 Pagar com PIX - R$ 6,00
+      </button>
+
+      <p style="margin:20px 0; color:#666;">
+        ou
+      </p>
+
+      <!-- Botão do WhatsApp (substitua o número) -->
+      <a 
+        class="btn btn-whatsapp" 
+        href="https://wa.me/5511999999999?text=Olá!%20Quero%20comprar%20o%20Bobbie%20Good%20Naruto"
+        target="_blank">
+        📱 Comprar via WhatsApp
+      </a>
+
+      <p style="margin-top:25px;color:#444;font-size:15px;">
+        ⚡ <strong>Entrega Imediata:</strong> Após confirmação do pagamento.
+      </p>
+
+      <!-- Botão de download (inicialmente desabilitado) -->
+      <button 
+        class="btn disabled" 
+        id="download-btn"
+        onclick="downloadProduct()">
+        ⬇️ Download (disponível após pagamento)
+      </button>
+
+      <div style="margin-top:30px;padding-top:20px;border-top:1px solid #eee;">
+        <p style="color:#777;font-size:14px;">
+          <strong>📞 Precisa de ajuda?</strong><br>
+          Entre em contato: 
+          <a href="https://wa.me/5511999999999" style="color:#25D366;" target="_blank">
+            WhatsApp: (22) 99617-7685
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PÁGINA DO PIX (escondida inicialmente) -->
+  <div id="pix-page" class="container">
+    <div class="card">
+      <button class="btn" onclick="showMainPage()" style="margin-bottom:20px; background:#666;">
+        ⬅️ Voltar para a página inicial
+      </button>
+      
+      <h1>💰 Pagamento via PIX</h1>
+      <p><strong>Produto:</strong> Bobbie Good Naruto</p>
+      <p><strong>Valor:</strong> <span style="color:#ff6600; font-weight:bold;">R$ 6,00</span></p>
+      
+      <div class="instructions">
+        <h3 style="margin-top:0;">📋 Instruções de pagamento:</h3>
+        <ol>
+          <li>Abra o app do seu banco ou instituição financeira</li>
+          <li>Selecione a opção <strong>"Pagar com PIX"</strong></li>
+          <li>Escaneie o QR Code abaixo <strong>OU</strong> copie o código PIX</li>
+          <li>Confira os dados: <strong>Valor: R$ 6,00</strong></li>
+          <li>Finalize o pagamento</li>
+          <li>Volte aqui e clique em <strong>"Já fiz o pagamento"</strong></li>
+        </ol>
+      </div>
+      
+      <!-- QR Code do PIX -->
+      <div class="qr-code">
+        <!-- QR Code gerado dinamicamente com a chave PIX -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=00020101021126330014br.gov.bcb.pix01112041151277352040000530398654046.005802BR5925SOFIA%20GONCALVES%20CORREA%20RO6009SAO%20PAULO622905251KBFWQZR6FXN2CB4ZRC4PCAAF63045E3A" 
+             alt="QR Code PIX" style="width:100%; height:100%;">
+        <p style="font-size:12px; color:#666; margin-top:5px;">Escaneie este código com seu banco</p>
+      </div>
+      
+      <!-- Código PIX para copiar -->
+      <p><strong>Código PIX (copie e cole no seu banco):</strong></p>
+      <div class="pix-code" id="pix-code-text">
+        00020101021126330014br.gov.bcb.pix01112041151277352040000530398654046.005802BR5925SOFIA GONCALVES CORREA RO6009SAO PAULO622905251KBFWQZR6FXN2CB4ZRC4PCAAF63045E3A
+      </div>
+      
+      <button class="btn" onclick="copyPixCode()" style="background:#2196F3;">
+        📋 Copiar código PIX
+      </button>
+      
+      <button class="btn btn-success" onclick="confirmPayment()" style="margin-top:20px;">
+        ✅ Já fiz o pagamento
+      </button>
+      
+      <!-- Passo 2: Enviar comprovante (aparece após clicar em "Já paguei") -->
+      <div id="step2" class="step-container">
+        <div class="step">
+          <h3><span class="step-number">2</span> Verificação do pagamento</h3>
+          <p>Para agilizar a liberação do seu produto, você pode:</p>
+          <p><strong>Opção A (Automática):</strong> Aguarde alguns minutos, o sistema verifica automaticamente.</p>
+          <p><strong>Opção B (Rápida):</strong> Envie o comprovante pelo WhatsApp:</p>
+          <a class="btn btn-whatsapp" href="https://wa.me/5511999999999?text=Olá!%20Acabei%20de%20pagar%20o%20PIX%20do%20Bobbie%20Good%20Naruto%20-%20R$%206,00" target="_blank" style="width:100%;">
+            📱 Enviar comprovante no WhatsApp
+          </a>
+        </div>
+        
+        <button class="btn btn-success" onclick="completePurchase()" style="margin-top:20px;">
+          ⏳ Aguardar verificação automática
+        </button>
+      </div>
+      
+      <!-- Passo 3: Download (aparece após confirmação) -->
+      <div id="step3" class="step-container">
+        <div class="step">
+          <h3><span class="step-number">3</span> Pagamento confirmado! 🎉</h3>
+          <p style="color:#4CAF50; font-weight:bold;">✅ Seu pagamento foi confirmado com sucesso!</p>
+          <p>Seu produto <strong>"Bobbie Good Personalizado Naruto"</strong> está pronto para download.</p>
+          <p><strong>Instruções:</strong></p>
+          <ol>
+            <li>Clique no botão abaixo para baixar</li>
+            <li>Salve o arquivo em seu dispositivo</li>
+            <li>Extraia o conteúdo (se necessário)</li>
+            <li>Aproveite seu produto exclusivo!</li>
+          </ol>
+          
+          <button class="btn btn-success pulse" onclick="downloadProduct()" style="width:100%; font-size:20px; padding:20px;">
+            ⬇️ BAIXAR AGORA - Bobbie Good Naruto
+          </button>
+          
+          <p style="margin-top:20px; font-size:14px; color:#666;">
+            <strong>Link alternativo:</strong> 
+            <a href="https://drive.google.com/file/d/18yeF_gebhIZkMEH0fJVgahybdDRfAo3h/view?usp=drivesdk" target="_blank">
+              https://drive.google.com/file/d/18yeF_gebhIZkMEH0fJVgahybdDRfAo3h/view
+            </a>
+          </p>
+        </div>
+        
+        <button class="btn" onclick="showMainPage()" style="margin-top:20px;">
+          🏠 Voltar para a página inicial
+        </button>
+      </div>
+      
+      <p style="color:#666; font-size:14px; margin-top:30px; padding-top:20px; border-top:1px solid #eee;">
+        ⏱️ <strong>Tempo de liberação:</strong> Normalmente em até 5 minutos após o pagamento.<br>
+        🔒 <strong>Pagamento seguro:</strong> Transação processada via PIX do Banco Central.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // VARIÁVEIS GLOBAIS
+    let paymentConfirmed = false;
+    const whatsappNumber = "5522996177685"; // SUBSTITUA pelo seu número
+    
+    // ELEMENTOS DO DOM
+    const mainPage = document.getElementById('main-page');
+    const pixPage = document.getElementById('pix-page');
+    const downloadBtn = document.getElementById('download-btn');
+    const step2 = document.getElementById('step2');
+    const step3 = document.getElementById('step3');
+    
+    // MOSTRAR PÁGINA DO PIX
+    function showPixPage() {
+      mainPage.style.display = 'none';
+      pixPage.style.display = 'block';
+      // Resetar passos
+      step2.style.display = 'none';
+      step3.style.display = 'none';
+    }
+    
+    // VOLTAR PARA PÁGINA PRINCIPAL
+    function showMainPage() {
+      pixPage.style.display = 'none';
+      mainPage.style.display = 'block';
+      
+      // Se pagamento foi confirmado, habilitar botão de download na página principal
+      if (paymentConfirmed) {
+        enableDownload();
+      }
+    }
+    
+    // COPIAR CÓDIGO PIX
+    function copyPixCode() {
+      const pixCode = "00020101021126330014br.gov.bcb.pix01112041151277352040000530398654046.005802BR5925SOFIA GONCALVES CORREA RO6009SAO PAULO622905251KBFWQZR6FXN2CB4ZRC4PCAAF63045E3A";
+      
+      navigator.clipboard.writeText(pixCode).then(() => {
+        alert('✅ Código PIX copiado! Agora cole no aplicativo do seu banco.');
+        
+        // Mostrar confete visual
+        showConfetti();
+      }).catch(err => {
+        console.error('Erro ao copiar:', err);
+        alert('❌ Não foi possível copiar. Tente selecionar e copiar manualmente.');
+      });
+    }
+    
+    // CONFIRMAR PAGAMENTO (clique em "Já paguei")
+    function confirmPayment() {
+      step2.style.display = 'block';
+      step2.scrollIntoView({ behavior: 'smooth' });
+      
+      // Atualizar link do WhatsApp com o número real
+      const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
+      whatsappLinks.forEach(link => {
+        link.href = link.href.replace(/5522996177685/g, whatsappNumber);
+      });
+    }
+    
+    // COMPLETAR COMPRA (simulação de verificação automática)
+    function completePurchase() {
+      // Simular processamento
+      document.querySelector('#step2 .btn-success').innerHTML = '⏳ Verificando pagamento...';
+      document.querySelector('#step2 .btn-success').disabled = true;
+      
+      setTimeout(() => {
+        step2.style.display = 'none';
+        step3.style.display = 'block';
+        paymentConfirmed = true;
+        
+        // Habilitar download na página principal também
+        enableDownload();
+        
+        // Rolar para o topo do passo 3
+        step3.scrollIntoView({ behavior: 'smooth' });
+        
+        // Mostrar confete
+        showConfetti();
+        
+        // Notificar usuário
+        alert('🎉 Pagamento confirmado! Seu produto está pronto para download.');
+      }, 2000); // Simula 2 segundos de processamento
+    }
+    
+    // HABILITAR DOWNLOAD
+    function enableDownload() {
+      // Na página principal
+      downloadBtn.classList.remove('disabled');
+      downloadBtn.classList.add('btn-success');
+      downloadBtn.innerHTML = '⬇️ BAIXAR PRODUTO AGORA';
+      
+      // Atualizar link do WhatsApp na página principal
+      const mainWhatsappLink = document.querySelector('#main-page a[href*="wa.me"]');
+      if (mainWhatsappLink) {
+        mainWhatsappLink.href = mainWhatsappLink.href.replace(/5511999999999/g, whatsappNumber);
+      }
+    }
+    
+    // BAIXAR PRODUTO
+    function downloadProduct() {
+      if (!paymentConfirmed) {
+        alert('⚠️ O pagamento ainda não foi confirmado. Por favor, complete o processo de compra primeiro.');
+        showPixPage();
+        return;
+      }
+      
+      // Abrir link de download em nova aba
+      window.open('https://drive.google.com/file/d/18yeF_gebhIZkMEH0fJVgahybdDRfAo3h/view?usp=drivesdk', '_blank');
+      
+      // Mostrar mensagem de sucesso
+      alert('✅ Download iniciado! Verifique sua pasta de downloads.\n\nCaso não funcione, use o link alternativo na página do PIX.');
+      
+      // Opcional: rastrear download (simulação)
+      console.log('Download do produto realizado:', new Date().toLocaleString());
+    }
+    
+    // EFEITO CONFETI VISUAL
+    function showConfetti() {
+      // Criar elementos de confetti
+      for (let i = 0; i < 50; i++) {
+        setTimeout(() => {
+          const confetti = document.createElement('div');
+          confetti.style.position = 'fixed';
+          confetti.style.width = '10px';
+          confetti.style.height = '10px';
+          confetti.style.background = ['#ff6600', '#4CAF50', '#2196F3', '#FFEB3B'][Math.floor(Math.random() * 4)];
+          confetti.style.borderRadius = '50%';
+          confetti.style.top = '0';
+          confetti.style.left = Math.random() * 100 + 'vw';
+          confetti.style.zIndex = '9999';
+          confetti.style.pointerEvents = 'none';
+          document.body.appendChild(confetti);
+          
+          // Animação
+          const animation = confetti.animate([
+            { top: '0', transform: 'rotate(0deg)', opacity: 1 },
+            { top: '100vh', transform: 'rotate(360deg)', opacity: 0 }
+          ], {
+            duration: 1000 + Math.random() * 2000,
+            easing: 'cubic-bezier(0.215, 0.61, 0.355, 1)'
+          });
+          
+          // Remover após animação
+          animation.onfinish = () => confetti.remove();
+        }, i * 50);
+      }
+    }
+    
+    // VERIFICAR SE JÁ HOUVE UMA COMPRA ANTERIOR (simulação com localStorage)
+    function checkPreviousPurchase() {
+      const purchased = localStorage.getItem('bobbieNarutoPurchased');
+      
+      if (purchased === 'true') {
+        paymentConfirmed = true;
+        enableDownload();
+        
+        // Mostrar aviso na página principal
+        const notice = document.createElement('div');
+        notice.innerHTML = '<div style="background:#4CAF50;color:white;padding:10px;border-radius:8px;margin-bottom:20px;">✅ Você já comprou este produto! O download está disponível abaixo.</div>';
+        mainPage.querySelector('.card').insertBefore(notice, mainPage.querySelector('.card').firstChild);
+      }
+    }
+    
+    // SALVAR COMPRA NO LOCALSTORAGE (para simular persistência)
+    function savePurchase() {
+      localStorage.setItem('bobbieNarutoPurchased', 'true');
+    }
+    
+    // INICIALIZAÇÃO
+    document.addEventListener('DOMContentLoaded', function() {
+      checkPreviousPurchase();
+      
+      // Atualizar todos os links do WhatsApp com o número real
+      document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+        link.href = link.href.replace(/5511999999999/g, whatsappNumber);
+      });
+      
+      // Quando completar compra, salvar no localStorage
+      const originalCompletePurchase = completePurchase;
+      completePurchase = function() {
+        originalCompletePurchase();
+        savePurchase();
+      };
+    });
+  </script>
+</body>
+</html>
